@@ -9,10 +9,10 @@
     <hr />
     <dl class="dl-horizontal">
         <dt>
-            @Html.DisplayNameFor(model => model.Type)
+            @Html.DisplayNameFor(model => model.VehicleType.Type)
         </dt>
         <dd>
-            @Html.DisplayFor(model => model.Type)
+            @Html.DisplayFor(model => model.VehicleType.Type)
         </dd>
         <dt>
             @Html.DisplayNameFor(model => model.RegNumber)
@@ -52,11 +52,6 @@
         <div class="form-actions no-color">
             <input type="submit" value="Kör ut" class="btn btn-default" /> |
             @Html.ActionLink("Tillbaka till översikten", "Index")
-            <div class="checkbox btn-lg">
-                <br>
-                @Html.Label("Markera kryssrutan för Kvitto")
-                @Html.CheckBox("iskvitto", true)
-            </div>
         </div>
     }
 </div>
